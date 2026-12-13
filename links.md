@@ -1,176 +1,204 @@
 # Links das imagens
 
-## 337_Sem_Titulo.png (334.4 KB)
+## Janken-GIFs/AZUL/DERROTA/PAPEL X TESOURA, TESOURA WIN.gif (9191.1 KB)
 
-![337_Sem_Titulo](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/337_Sem_Titulo.png)
+![PAPEL X TESOURA, TESOURA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/DERROTA/PAPEL%20X%20TESOURA%2C%20TESOURA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/337_Sem_Titulo.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/337_Sem_Titulo.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/DERROTA/PAPEL%20X%20TESOURA%2C%20TESOURA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/DERROTA/PAPEL%20X%20TESOURA%2C%20TESOURA%20WIN.gif
 
-## Anatsuken .png (218.6 KB)
+## Janken-GIFs/AZUL/DERROTA/PEDRA X PAPEL, PAPEL WIN.gif (9252.6 KB)
 
-![Anatsuken ](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Anatsuken%20.png)
+![PEDRA X PAPEL, PAPEL WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/DERROTA/PEDRA%20X%20PAPEL%2C%20PAPEL%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Anatsuken%20.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Anatsuken%20.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/DERROTA/PEDRA%20X%20PAPEL%2C%20PAPEL%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/DERROTA/PEDRA%20X%20PAPEL%2C%20PAPEL%20WIN.gif
 
-## Arte_montanha.png (55.5 KB)
+## Janken-GIFs/AZUL/DERROTA/TESOURA X PEDRA, PEDRA WIN.gif (9265.3 KB)
 
-![Arte_montanha](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Arte_montanha.png)
+![TESOURA X PEDRA, PEDRA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/DERROTA/TESOURA%20X%20PEDRA%2C%20PEDRA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Arte_montanha.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Arte_montanha.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/DERROTA/TESOURA%20X%20PEDRA%2C%20PEDRA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/DERROTA/TESOURA%20X%20PEDRA%2C%20PEDRA%20WIN.gif
 
-## Baki.png (143.7 KB)
+## Janken-GIFs/AZUL/EMPATE/PAPEL X PAPEL, EMPATE.gif (8885.7 KB)
 
-![Baki](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Baki.png)
+![PAPEL X PAPEL, EMPATE](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/EMPATE/PAPEL%20X%20PAPEL%2C%20EMPATE.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Baki.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Baki.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/EMPATE/PAPEL%20X%20PAPEL%2C%20EMPATE.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/EMPATE/PAPEL%20X%20PAPEL%2C%20EMPATE.gif
 
-## Blackleg.png (2562.0 KB)
+## Janken-GIFs/AZUL/EMPATE/PEDRA X PEDRA, EMPATE.gif (9000.5 KB)
 
-![Blackleg](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Blackleg.png)
+![PEDRA X PEDRA, EMPATE](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/EMPATE/PEDRA%20X%20PEDRA%2C%20EMPATE.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Blackleg.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Blackleg.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/EMPATE/PEDRA%20X%20PEDRA%2C%20EMPATE.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/EMPATE/PEDRA%20X%20PEDRA%2C%20EMPATE.gif
 
-## Candy_Blade.webp (26.9 KB)
+## Janken-GIFs/AZUL/EMPATE/TESOURA X TESOURA, EMPATE.gif (9038.3 KB)
 
-![Candy_Blade](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Candy_Blade.webp)
+![TESOURA X TESOURA, EMPATE](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/EMPATE/TESOURA%20X%20TESOURA%2C%20EMPATE.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Candy_Blade.webp
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Candy_Blade.webp
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/EMPATE/TESOURA%20X%20TESOURA%2C%20EMPATE.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/EMPATE/TESOURA%20X%20TESOURA%2C%20EMPATE.gif
 
-## Hakuto.png (180.8 KB)
+## Janken-GIFs/AZUL/VITÓRIA/PAPEL X PEDRA, PAPEL WIN.gif (9314.9 KB)
 
-![Hakuto](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Hakuto.png)
+![PAPEL X PEDRA, PAPEL WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/VIT%C3%93RIA/PAPEL%20X%20PEDRA%2C%20PAPEL%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Hakuto.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Hakuto.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/VIT%C3%93RIA/PAPEL%20X%20PEDRA%2C%20PAPEL%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/VIT%C3%93RIA/PAPEL%20X%20PEDRA%2C%20PAPEL%20WIN.gif
 
-## Humanity.gif (13313.6 KB)
+## Janken-GIFs/AZUL/VITÓRIA/PEDRA X TESOURA, PEDRA WIN.gif (9286.6 KB)
 
-![Humanity](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Humanity.gif)
+![PEDRA X TESOURA, PEDRA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/VIT%C3%93RIA/PEDRA%20X%20TESOURA%2C%20PEDRA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Humanity.gif
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Humanity.gif
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/VIT%C3%93RIA/PEDRA%20X%20TESOURA%2C%20PEDRA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/VIT%C3%93RIA/PEDRA%20X%20TESOURA%2C%20PEDRA%20WIN.gif
 
-## Ink.webp (23.3 KB)
+## Janken-GIFs/AZUL/VITÓRIA/TESOURA X PAPEL, TESOURA WIN.gif (9273.9 KB)
 
-![Ink](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Ink.webp)
+![TESOURA X PAPEL, TESOURA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/VIT%C3%93RIA/TESOURA%20X%20PAPEL%2C%20TESOURA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Ink.webp
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Ink.webp
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/AZUL/VIT%C3%93RIA/TESOURA%20X%20PAPEL%2C%20TESOURA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/AZUL/VIT%C3%93RIA/TESOURA%20X%20PAPEL%2C%20TESOURA%20WIN.gif
 
-## Kami-te.png (132.6 KB)
+## Janken-GIFs/BLACK FLASH/DERROTA/PAPEL X TESOURA, TESOURA WIN.gif (7867.7 KB)
 
-![Kami-te](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Kami-te.png)
+![PAPEL X TESOURA, TESOURA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/DERROTA/PAPEL%20X%20TESOURA%2C%20TESOURA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Kami-te.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Kami-te.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/DERROTA/PAPEL%20X%20TESOURA%2C%20TESOURA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/DERROTA/PAPEL%20X%20TESOURA%2C%20TESOURA%20WIN.gif
 
-## Kure.png (150.7 KB)
+## Janken-GIFs/BLACK FLASH/DERROTA/PEDRA X PAPEL, PAPEL WIN.gif (7791.6 KB)
 
-![Kure](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Kure.png)
+![PEDRA X PAPEL, PAPEL WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/DERROTA/PEDRA%20X%20PAPEL%2C%20PAPEL%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Kure.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Kure.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/DERROTA/PEDRA%20X%20PAPEL%2C%20PAPEL%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/DERROTA/PEDRA%20X%20PAPEL%2C%20PAPEL%20WIN.gif
 
-## Placeholder.webp (15.4 KB)
+## Janken-GIFs/BLACK FLASH/DERROTA/TESOURA X PEDRA, PEDRA WIN.gif (7958.0 KB)
 
-![Placeholder](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Placeholder.webp)
+![TESOURA X PEDRA, PEDRA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/DERROTA/TESOURA%20X%20PEDRA%2C%20PEDRA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Placeholder.webp
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Placeholder.webp
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/DERROTA/TESOURA%20X%20PEDRA%2C%20PEDRA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/DERROTA/TESOURA%20X%20PEDRA%2C%20PEDRA%20WIN.gif
 
-## Port.png (352.3 KB)
+## Janken-GIFs/BLACK FLASH/EMPATE/PAPEL X PAPEL, EMPATE.gif (7486.8 KB)
 
-![Port](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Port.png)
+![PAPEL X PAPEL, EMPATE](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/EMPATE/PAPEL%20X%20PAPEL%2C%20EMPATE.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Port.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Port.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/EMPATE/PAPEL%20X%20PAPEL%2C%20EMPATE.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/EMPATE/PAPEL%20X%20PAPEL%2C%20EMPATE.gif
 
-## Punho avatar.png (192.1 KB)
+## Janken-GIFs/BLACK FLASH/EMPATE/PEDRA X PEDRA, EMPATE.gif (7658.1 KB)
 
-![Punho avatar](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho%20avatar.png)
+![PEDRA X PEDRA, EMPATE](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/EMPATE/PEDRA%20X%20PEDRA%2C%20EMPATE.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Punho%20avatar.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho%20avatar.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/EMPATE/PEDRA%20X%20PEDRA%2C%20EMPATE.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/EMPATE/PEDRA%20X%20PEDRA%2C%20EMPATE.gif
 
-## Punho_Baleia.png (105.5 KB)
+## Janken-GIFs/BLACK FLASH/EMPATE/TESOURA X TESOURA, EMPATE.gif (7768.7 KB)
 
-![Punho_Baleia](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho_Baleia.png)
+![TESOURA X TESOURA, EMPATE](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/EMPATE/TESOURA%20X%20TESOURA%2C%20EMPATE.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Punho_Baleia.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho_Baleia.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/EMPATE/TESOURA%20X%20TESOURA%2C%20EMPATE.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/EMPATE/TESOURA%20X%20TESOURA%2C%20EMPATE.gif
 
-## Punho_Furacao.png (69.9 KB)
+## Janken-GIFs/BLACK FLASH/VITÓRIA/PAPEL X PEDRA, PAPEL WIN.gif (7792.4 KB)
 
-![Punho_Furacao](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho_Furacao.png)
+![PAPEL X PEDRA, PAPEL WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/PAPEL%20X%20PEDRA%2C%20PAPEL%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Punho_Furacao.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho_Furacao.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/PAPEL%20X%20PEDRA%2C%20PAPEL%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/PAPEL%20X%20PEDRA%2C%20PAPEL%20WIN.gif
 
-## Punho_lariat.png (193.3 KB)
+## Janken-GIFs/BLACK FLASH/VITÓRIA/PEDRA X TESOURA, PEDRA WIN.gif (7966.1 KB)
 
-![Punho_lariat](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho_lariat.png)
+![PEDRA X TESOURA, PEDRA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/PEDRA%20X%20TESOURA%2C%20PEDRA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Punho_lariat.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Punho_lariat.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/PEDRA%20X%20TESOURA%2C%20PEDRA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/PEDRA%20X%20TESOURA%2C%20PEDRA%20WIN.gif
 
-## RyoJ.png (2354.4 KB)
+## Janken-GIFs/BLACK FLASH/VITÓRIA/TESOURA X PAPEL, TESOURA WIN.gif (7804.8 KB)
 
-![RyoJ](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/RyoJ.png)
+![TESOURA X PAPEL, TESOURA WIN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/TESOURA%20X%20PAPEL%2C%20TESOURA%20WIN.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/RyoJ.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/RyoJ.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/TESOURA%20X%20PAPEL%2C%20TESOURA%20WIN.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Janken-GIFs/BLACK%20FLASH/VIT%C3%93RIA/TESOURA%20X%20PAPEL%2C%20TESOURA%20WIN.gif
 
-## SHICHISEIKEN.webp (22.3 KB)
+## Pnc.gif (202.3 KB)
 
-![SHICHISEIKEN](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/SHICHISEIKEN.webp)
+![Pnc](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/SHICHISEIKEN.webp
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/SHICHISEIKEN.webp
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Pnc.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc.gif
 
-## Sapo_flame.png (66.3 KB)
+## Pnc_G.gif (5292.7 KB)
 
-![Sapo_flame](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Sapo_flame.png)
+![Pnc_G](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc_G.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Sapo_flame.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Sapo_flame.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Pnc_G.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc_G.gif
 
-## Sinterklaas.png (445.8 KB)
+## Pnc_GK.gif (15350.0 KB)
 
-![Sinterklaas](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Sinterklaas.png)
+![Pnc_GK](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc_GK.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Sinterklaas.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Sinterklaas.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Pnc_GK.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc_GK.gif
 
-## True_ryusoken.png (310.3 KB)
+## Pnc_K.gif (104.9 KB)
 
-![True_ryusoken](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/True_ryusoken.png)
+![Pnc_K](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc_K.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/True_ryusoken.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/True_ryusoken.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Pnc_K.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Pnc_K.gif
 
-## bashosen.webp (34.4 KB)
+## e73599cde1239e116f2b4d20c9c25ef1_1.jpg (137.9 KB)
 
-![bashosen](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/bashosen.webp)
+![e73599cde1239e116f2b4d20c9c25ef1_1](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/e73599cde1239e116f2b4d20c9c25ef1_1.jpg)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/bashosen.webp
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/bashosen.webp
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/e73599cde1239e116f2b4d20c9c25ef1_1.jpg
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/e73599cde1239e116f2b4d20c9c25ef1_1.jpg
 
-## combat.png (33.6 KB)
+## papel.gif (22494.7 KB)
 
-![combat](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/combat.png)
+![papel](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/papel.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/combat.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/combat.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/papel.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/papel.gif
 
-## jeet.png (73.2 KB)
+## papel_K.gif (26124.1 KB)
 
-![jeet](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/jeet.png)
+![papel_K](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/papel_K.gif)
 
-- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/jeet.png
-- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/jeet.png
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/papel_K.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/papel_K.gif
+
+## pedra.gif (22269.2 KB)
+
+![pedra](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/pedra.gif)
+
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/pedra.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/pedra.gif
+
+## pedra_K.gif (26618.5 KB)
+
+![pedra_K](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/pedra_K.gif)
+
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/pedra_K.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/pedra_K.gif
+
+## tesoura.gif (22648.5 KB)
+
+![tesoura](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/tesoura.gif)
+
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/tesoura.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/tesoura.gif
+
+## tesoura_K.gif (27289.6 KB)
+
+![tesoura_K](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/tesoura_K.gif)
+
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/tesoura_K.gif
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/tesoura_K.gif
