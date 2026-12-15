@@ -1,0 +1,30 @@
+
+# ICON EGO
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/Ego-icon.png
+
+# AART 1
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart1.jpg
+
+# AART 2
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart2.jpg
+
+# AART 3
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart3.webp
+
+# AART 4
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart4.jpg
+
+# AART 5
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart5.webp
+
+# AART 6
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart6.jpg
+
+# AART 7
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart7.jpg
+
+# AART 8
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/aart_dominio.jpg
+
+# AART 9
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/empirico.gif
