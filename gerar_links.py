@@ -33,9 +33,21 @@ def encontrar_imagens(raiz: Path):
             yield caminho
 
 
+def achar_raiz_repo(pasta: Path) -> Path:
+    """Sobe pelas pastas até achar a que contém .git (a raiz do repositório).
+    Se não achar, usa a própria pasta."""
+    for candidata in [pasta, *pasta.parents]:
+        if (candidata / ".git").exists():
+            return candidata
+    return pasta
+
+
 def main():
     p = argparse.ArgumentParser(description="Gera links diretos para imagens e GIFs.")
-    p.add_argument("pasta", help="pasta do repositório local")
+    p.add_argument(
+        "pasta",
+        help="pasta a varrer (pode ser o repositório inteiro ou só uma subpasta dele)",
+    )
     p.add_argument("--usuario", required=True, help="usuário do GitHub")
     p.add_argument("--repo", required=True, help="nome do repositório")
     p.add_argument("--branch", default="main", help="branch (padrão: main)")
@@ -46,13 +58,21 @@ def main():
     if not raiz.is_dir():
         raise SystemExit(f"Pasta não encontrada: {raiz}")
 
+    # Os links precisam do caminho a partir da raiz do repositório.
+    # Ex.: varrendo só "Toya-assents", o link deve incluir "Toya-assents/".
+    raiz_repo = achar_raiz_repo(raiz)
+    if raiz_repo == raiz and not (raiz / ".git").exists():
+        print("Aviso: não achei uma pasta .git acima; usando a pasta informada como raiz.")
+    elif raiz_repo != raiz:
+        print(f"Raiz do repositório: {raiz_repo}")
+
     itens = []
     for arq in encontrar_imagens(raiz):
-        # caminho relativo com barras normais, codificado para URL
-        rel = quote(arq.relative_to(raiz).as_posix())
+        # caminho relativo à raiz do repo, com barras normais, codificado para URL
+        rel = quote(arq.relative_to(raiz_repo).as_posix())
         itens.append(
             {
-                "arquivo": arq.relative_to(raiz).as_posix(),
+                "arquivo": arq.relative_to(raiz_repo).as_posix(),
                 "tamanho_kb": round(arq.stat().st_size / 1024, 1),
                 "raw": f"https://raw.githubusercontent.com/{args.usuario}/{args.repo}/{args.branch}/{rel}",
                 "jsdelivr": f"https://cdn.jsdelivr.net/gh/{args.usuario}/{args.repo}@{args.branch}/{rel}",
