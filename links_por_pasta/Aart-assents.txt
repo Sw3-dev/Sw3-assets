@@ -1,4 +1,8 @@
 
+
+# ICON PADRÃO
+https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/Icon_padr%C3%A3o.png
+
 # ICON EGO
 https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/Ego-icon.png
 

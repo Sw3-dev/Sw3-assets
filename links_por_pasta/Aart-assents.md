@@ -7,6 +7,13 @@
 - raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/Ego-icon.png
 - jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Aart-assents/Ego-icon.png
 
+## Aart-assents/Icon_padrão.png (146.0 KB)
+
+![Icon_padrão](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Aart-assents/Icon_padr%C3%A3o.png)
+
+- raw: https://raw.githubusercontent.com/Sw3-dev/Sw3-assets/main/Aart-assents/Icon_padr%C3%A3o.png
+- jsDelivr: https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Aart-assents/Icon_padr%C3%A3o.png
+
 ## Aart-assents/aart1.jpg (104.8 KB)
 
 ![aart1](https://cdn.jsdelivr.net/gh/Sw3-dev/Sw3-assets@main/Aart-assents/aart1.jpg)
